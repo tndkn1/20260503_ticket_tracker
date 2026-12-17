@@ -47,7 +47,7 @@
     "typescript": "^5"
   },
   "overrides": {
-    "ws": "8.21.0",
+    "ws": "8.23.0",
     "postcss": "8.5.31",
     "esbuild": "0.28.2"
   }
