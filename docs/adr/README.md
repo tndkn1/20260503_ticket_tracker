@@ -31,3 +31,7 @@
 | 番号 | タイトル | 状態 | 日付 |
 |---|---|---|---|
 | [0001](0001-record-architecture-decisions.md) | 技術・設計上の判断を ADR として記録する | 承認済み | 2026-12-19 |
+| [0002](0002-migrate-middleware-to-proxy.md) | 認証ガードを Next.js 16 の proxy に移行する | 承認済み | 2026-12-19 |
+| [0003](0003-standardize-on-node-24.md) | Node.js を 24（LTS）に揃え、npm 12 を使う | 承認済み | 2026-12-19 |
+| [0004](0004-pin-allowed-install-scripts.md) | インストールスクリプトの許可をバージョン固定にする | 承認済み | 2026-12-19 |
+| [0005](0005-keep-github-actions-on-latest-major.md) | GitHub Actions の公式アクションは最新のメジャーバージョンを使う | 承認済み | 2026-12-19 |
