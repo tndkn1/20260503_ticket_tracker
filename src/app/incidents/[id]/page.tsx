@@ -101,6 +101,15 @@ const CLOSE_CODE_LABELS: Record<string, string> = {
   other:          "その他",
 };
 
+function DetailRow({ label, value }: { label: string; value: string | null | undefined }) {
+  return (
+    <div>
+      <p className="text-xs text-muted-foreground">{label}</p>
+      <p className="text-sm">{value || "—"}</p>
+    </div>
+  );
+}
+
 export default function IncidentDetailPage({
   params,
 }: {
@@ -221,15 +230,6 @@ export default function IncidentDetailPage({
 
   const isActive = incident.status !== "resolved" && incident.status !== "closed";
   const nextStatuses = STATUS_TRANSITIONS[incident.status] ?? [];
-
-  function DetailRow({ label, value }: { label: string; value: string | null | undefined }) {
-    return (
-      <div>
-        <p className="text-xs text-muted-foreground">{label}</p>
-        <p className="text-sm">{value || "—"}</p>
-      </div>
-    );
-  }
 
   return (
     <div className="min-h-screen bg-background">

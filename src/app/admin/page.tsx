@@ -40,8 +40,8 @@ export default function AdminPage() {
   const [submitting, setSubmitting] = useState(false);
   const [form, setForm] = useState({ username: "", email: "", password: "", role: "member" });
 
+  // loading は初期値 true。再取得時は一覧を表示したまま更新する
   const fetchUsers = useCallback(async () => {
-    setLoading(true);
     try {
       const res = await fetch("/api/admin/users");
       if (res.status === 403) { router.push("/"); return; }
