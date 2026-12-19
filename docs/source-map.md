@@ -54,11 +54,11 @@
 
 ---
 
-## `src/middleware.ts`
+## `src/proxy.ts`
 
 | ファイル | 概要 |
 |---|---|
-| `middleware.ts` | 全ルートの認証ガード。JWT セッション検証・未認証時のリダイレクト・`x-user-id` / `x-username` / `x-user-role` ヘッダー付与 |
+| `proxy.ts` | 全ルートの認証ガード（Next.js 16 の Proxy。旧 middleware）。JWT セッション検証・未認証時のリダイレクト・`x-user-id` / `x-username` / `x-user-role` ヘッダー付与 |
 
 ---
 
