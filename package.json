@@ -50,5 +50,11 @@
     "ws": "8.23.0",
     "postcss": "8.5.31",
     "esbuild": "0.28.2"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.9.0": true,
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true,
+    "unrs-resolver@1.11.1": true
   }
 }
