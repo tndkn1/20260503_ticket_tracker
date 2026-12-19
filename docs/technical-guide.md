@@ -63,7 +63,7 @@
 
 ### ルート保護
 
-`src/middleware.ts` が保護を担当する。
+`src/proxy.ts`（Next.js 16 で middleware から改名された Proxy）が保護を担当する。
 
 公開パス:
 
@@ -188,7 +188,7 @@ if (process.env.TURSO_DATABASE_URL) {
 
 `GET /api/sla-check` と `POST /api/sla-check` は `resolved` と `closed` 以外を対象にする。未検知の違反だけを更新し、Slack に通知する。
 
-このルートは middleware の通常ログイン保護からは除外し、Route Handler 側で `CRON_SECRET` を使った Bearer 認証を行う。本番環境では `Authorization: Bearer <CRON_SECRET>` が必要。ローカル開発では `CRON_SECRET` なしでも実行できる。
+このルートは proxy の通常ログイン保護からは除外し、Route Handler 側で `CRON_SECRET` を使った Bearer 認証を行う。本番環境では `Authorization: Bearer <CRON_SECRET>` が必要。ローカル開発では `CRON_SECRET` なしでも実行できる。
 
 レスポンスは以下。
 
